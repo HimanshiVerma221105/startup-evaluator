@@ -152,3 +152,4 @@ uvicorn==0.58.0
 wheel==0.48.0
 yarl==1.25.1
 youtube-transcript-api==1.2.6
+google-genai==1.65.0
