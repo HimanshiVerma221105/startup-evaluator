@@ -1,0 +1,115 @@
+{
+  "config": "A_baseline",
+  "model": "openai/gpt-oss-120b",
+  "retries": 0,
+  "tokens": 3951,
+  "ok": true,
+  "error": null,
+  "result": {
+    "market": {
+      "tam_usd": 300000000.0,
+      "sam_usd": 90000000.0,
+      "som_usd": 900000.0,
+      "assumptions": [
+        "~15 million freelancers in India plus 0.5 million small agencies",
+        "Average annual spend on invoicing automation $20 per user",
+        "30% of target market would adopt a specialized tool",
+        "1% market capture in early years"
+      ],
+      "trends": [
+        "Rapid growth of gig economy in India",
+        "Increasing adoption of digital payments and online invoicing",
+        "Widespread use of WhatsApp for business communication"
+      ],
+      "sources": [],
+      "confidence": "medium"
+    },
+    "competition": {
+      "competitors": [
+        {
+          "name": "Zoho Invoice",
+          "url": "https://www.zoho.com/invoice/",
+          "pricing": "unknown",
+          "positioning": "online invoicing and payment automation",
+          "source": null
+        },
+        {
+          "name": "FreshBooks",
+          "url": "https://www.freshbooks.com/",
+          "pricing": "unknown",
+          "positioning": "online invoicing and payment automation",
+          "source": null
+        },
+        {
+          "name": "QuickBooks",
+          "url": "https://quickbooks.intuit.com/",
+          "pricing": "unknown",
+          "positioning": "online invoicing and payment automation",
+          "source": null
+        },
+        {
+          "name": "Wave",
+          "url": "https://www.waveapps.com/",
+          "pricing": "unknown",
+          "positioning": "online invoicing and payment automation",
+          "source": null
+        }
+      ],
+      "gaps": [
+        "WhatsApp reminder channel",
+        "AI-driven late payment prediction",
+        "Tailored for Indian freelancers"
+      ],
+      "moat": "Proprietary dataset of Indian payment behavior and deep integration with WhatsApp Business API"
+    },
+    "tech": {
+      "components": [
+        "Email automation engine",
+        "WhatsApp Business API integration",
+        "Machine learning prediction model",
+        "Web dashboard",
+        "API connectors to accounting tools"
+      ],
+      "maturity": "emerging",
+      "mvp_weeks": 12,
+      "risks": [
+        "WhatsApp API policy changes",
+        "Model accuracy limitations",
+        "Data privacy compliance in India",
+        "User acquisition cost",
+        "Integration complexity with existing accounting software"
+      ]
+    },
+    "business": {
+      "pricing_options": [
+        "Free tier with limited reminders",
+        "Pro tier $10/month",
+        "Pay\u2011per\u2011reminder $0.5 each"
+      ],
+      "ltv": 240.0,
+      "ltv_cac_ratio": 6.0,
+      "payback_months": 4.0,
+      "breakeven_customers": 500,
+      "notes": ""
+    },
+    "verdict": {
+      "scores": {
+        "market": 7,
+        "competition": 6,
+        "technical": 7,
+        "business": 6
+      },
+      "recommendation": "go",
+      "rationale": "The Indian freelance market is sizable and growing, with limited solutions offering WhatsApp reminders and predictive analytics. Existing competitors lack these differentiated features. Technical implementation leverages mature APIs and modest ML, presenting manageable risk. The business model shows a healthy LTV/CAC ratio and reasonable payback period, supporting a go decision.",
+      "assumptions_to_validate": [
+        "Exact number of freelancers willing to pay for automation",
+        "Willingness to pay $10/month or per\u2011reminder pricing",
+        "Cost and reliability of WhatsApp Business API for bulk messaging",
+        "Churn rate and average customer lifespan",
+        "Customer acquisition cost in Indian market"
+      ],
+      "missing_sections": []
+    }
+  },
+  "seconds": 4.05
+}

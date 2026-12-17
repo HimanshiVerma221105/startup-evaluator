@@ -1,0 +1,125 @@
+{
+  "config": "A_baseline",
+  "model": "openai/gpt-oss-120b",
+  "retries": 0,
+  "tokens": 3752,
+  "ok": true,
+  "error": null,
+  "result": {
+    "market": {
+      "tam_usd": 5000000000.0,
+      "sam_usd": 1000000000.0,
+      "som_usd": 50000000.0,
+      "assumptions": [
+        "~500 million dog owners worldwide",
+        "10% adoption rate among owners",
+        "Average revenue per paying user $30 per year"
+      ],
+      "trends": [
+        "Growing pet humanization",
+        "High mobile social media usage",
+        "Increasing spend on pet products"
+      ],
+      "sources": [],
+      "confidence": "medium"
+    },
+    "competition": {
+      "competitors": [
+        {
+          "name": "Facebook",
+          "url": "https://facebook.com",
+          "pricing": "unknown",
+          "positioning": "General social network for all users",
+          "source": null
+        },
+        {
+          "name": "Instagram",
+          "url": "https://instagram.com",
+          "pricing": "unknown",
+          "positioning": "Photo and video sharing platform",
+          "source": null
+        },
+        {
+          "name": "TikTok",
+          "url": "https://tiktok.com",
+          "pricing": "unknown",
+          "positioning": "Short\u2011form video platform",
+          "source": null
+        },
+        {
+          "name": "Dogster",
+          "url": "https://dogster.com",
+          "pricing": "unknown",
+          "positioning": "Community site for dog owners",
+          "source": null
+        },
+        {
+          "name": "BarkBuddy",
+          "url": "https://barkbuddy.com",
+          "pricing": "unknown",
+          "positioning": "Dog social/matching platform",
+          "source": null
+        }
+      ],
+      "gaps": [
+        "Dog\u2011specific profile fields and health tracking",
+        "Tailored content discovery for breeds",
+        "Integrated pet\u2011service marketplace",
+        "Community moderation focused on animal welfare"
+      ],
+      "moat": "First\u2011mover advantage in a dedicated dog\u2011owner network combined with proprietary dog\u2011profile data and brand partnerships"
+    },
+    "tech": {
+      "components": [
+        "iOS/Android mobile app",
+        "RESTful backend API",
+        "Scalable cloud database",
+        "CDN for image/video storage",
+        "Recommendation engine for pet content",
+        "User authentication & OAuth",
+        "Automated moderation tools"
+      ],
+      "maturity": "emerging",
+      "mvp_weeks": 12,
+      "risks": [
+        "Acquiring critical mass of users",
+        "Content moderation specific to animals",
+        "High churn without strong network effects",
+        "Data privacy for owner information",
+        "Scaling image/video storage cost"
+      ]
+    },
+    "business": {
+      "pricing_options": [
+        "Freemium with ads",
+        "Premium subscription (ad\u2011free + extra features)",
+        "Marketplace transaction fee for pet products",
+        "Branded advertising for pet brands"
+      ],
+      "ltv": 30.0,
+      "ltv_cac_ratio": 1.5,
+      "payback_months": 8.0,
+      "breakeven_customers": 10000,
+      "notes": ""
+    },
+    "verdict": {
+      "scores": {
+        "market": 7,
+        "competition": 5,
+        "technical": 8,
+        "business": 6
+      },
+      "recommendation": "pivot",
+      "rationale": "The concept taps a passionate niche but faces steep user\u2011acquisition challenges against entrenched platforms. A pivot toward a dog\u2011focused marketplace or service hub leveraging the community could achieve clearer monetisation while still benefiting from the social layer.",
+      "assumptions_to_validate": [
+        "Dog owners willingness to join a dog\u2011only network",
+        "Willingness to pay for premium features",
+        "Achievable customer acquisition cost",
+        "Potential ad revenue per active user",
+        "Speed at which network effects materialise"
+      ],
+      "missing_sections": []
+    }
+  },
+  "seconds": 10.89
+}
